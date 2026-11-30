@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Setsu (節) — Quiet Sobriety &amp; Moderation Watch Counter</title>
+<meta name="description" content="Zero ads, zero accounts, zero tracking. Minimalist sobriety &amp; moderation day counter with stealth Apple Watch complications. Pay once, yours for good.">
+<link rel="stylesheet" href="style.css">
+<script>
+try {
+  var t = localStorage.getItem('pivis-theme');
+  if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+} catch (e) {}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand-group">
+      <a class="back" href="/">← Pivis</a>
+      <a class="brand" href="./">
+        <svg class="mark-ring" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M14.5 3.3A9 9 0 1 1 9.5 3.3" stroke-linecap="round"/>
+          <circle cx="12" cy="3" r="1.4" fill="currentColor" stroke="none"/>
+        </svg>
+        <span>Setsu 節</span>
+      </a>
+    </div>
+    <nav class="links" aria-label="Navigation">
+      <a href="./" aria-current="page" data-i18n="nav_home">Overview</a>
+      <a href="privacy.html" data-i18n="nav_privacy">Privacy</a>
+      <a href="terms.html" data-i18n="nav_terms">Terms</a>
+      <a href="press.html" data-i18n="nav_press">Press Kit</a>
+      <span class="controls">
+        <select class="lang-select" id="langSelect" aria-label="Language">
+          <option value="en">EN</option>
+          <option value="ja">日本語</option>
+          <option value="ko">한국어</option>
+          <option value="de">Deutsch</option>
+          <option value="zh-Hant">繁體中文</option>
+        </select>
+        <button class="theme-btn" id="themeBtn" type="button" aria-label="Toggle theme">◐</button>
+      </span>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <span class="pill" data-i18n="pill">0 Ads · 0 Accounts · 0 Tracking · Pay Once</span>
+      <h1 data-i18n="hero_title">Quiet discipline, kept strictly to yourself.</h1>
+      <p class="lead" data-i18n="hero_lead">A minimalist sobriety &amp; moderation dial for iPhone and Apple Watch. Track full abstinence or weekly clear days without shame, subscription traps, or awkward wrist labels.</p>
+      <div class="dial-demo" aria-hidden="true">
+        <div class="dial-num">42</div>
+        <div class="dial-sub" data-i18n="dial_sub">CLEAR DAYS</div>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="sec_features">Built for real life</h2>
+      <div class="grid">
+        <div class="card">
+          <h3 data-i18n="f1_t">Full Quit or Clear-Day Moderation</h3>
+          <p data-i18n="f1_d">Switch between continuous streaks and weekly moderation goals (e.g., 5 alcohol-free days/week). Logging a drink never wipes your yearly clear-day total.</p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="f2_t">Stealth Apple Watch Complications</h3>
+          <p data-i18n="f2_d">Discreet dial rings and plain numbers on your wrist and Lock Screen — zero "NO ALCOHOL" or cigarette icons visible to coworkers or friends.</p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="f3_t">2026 Nicotine &amp; Price History Engine</h3>
+          <p data-i18n="f3_d">Presets for cigarettes, heated tobacco (IQOS / Ploom / glo / lil), vapes, nicotine pouches (Snus / Zyn), alcohol, and sugary drinks. Price updates never rewrite past savings.</p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="f4_t">Pay Once. Never Subscribed.</h3>
+          <p data-i18n="f4_d">Core tracking, private iCloud sync, Lock Screen stealth widgets, and the 60-second urge breathing card stay free. Unlock Pro forever with a single purchase (Family Sharing enabled).</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="sec_support">Support &amp; FAQ</h2>
+      <div class="note">
+        <strong data-i18n="sup_label">Direct Support:</strong>
+        <span data-i18n="sup_text">Questions, feedback, or restore-purchase help? Email</span>
+        <a href="mailto:ttypp2000@126.com">ttypp2000@126.com</a>
+      </div>
+      <ul>
+        <li data-i18n="faq1"><strong>How does sync work without an account?</strong> Setsu stores all logs locally via SwiftData and syncs exclusively through your own private Apple iCloud database.</li>
+        <li data-i18n="faq2"><strong>Does Setsu read Apple Health?</strong> No. Setsu does not request HealthKit permissions and collects zero personal data.</li>
+        <li data-i18n="faq3"><strong>Non-Medical Notice:</strong> Setsu is a personal habit timer and self-logging tool, not a medical device. If you experience heavy alcohol dependence, consult a physician before stopping abruptly.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div>
+      <a href="./" data-i18n="nav_home">Overview</a> ·
+      <a href="privacy.html" data-i18n="nav_privacy">Privacy</a> ·
+      <a href="terms.html" data-i18n="nav_terms">Terms</a> ·
+      <a href="press.html" data-i18n="nav_press">Press Kit</a>
+    </div>
+    <div>© 2026 Setsu (節) · Pivis Studio</div>
+  </footer>
+</div>
+
+<script>
+const I18N = {
+  en: {
+    nav_home: "Overview", nav_privacy: "Privacy", nav_terms: "Terms", nav_press: "Press Kit",
+    pill: "0 Ads · 0 Accounts · 0 Tracking · Pay Once",
+    hero_title: "Quiet discipline, kept strictly to yourself.",
+    hero_lead: "A minimalist sobriety & moderation dial for iPhone and Apple Watch. Track full abstinence or weekly clear days without shame, subscription traps, or awkward wrist labels.",
+    dial_sub: "CLEAR DAYS",
+    sec_features: "Built for real life",
+    f1_t: "Full Quit or Clear-Day Moderation",
+    f1_d: "Switch between continuous streaks and weekly moderation goals (e.g., 5 clear days/week). Logging a drink never wipes your yearly clear-day total.",
+    f2_t: "Stealth Apple Watch Complications",
+    f2_d: "Discreet dial rings and plain numbers on your wrist and Lock Screen — zero awkward labels or icons visible to people around you.",
+    f3_t: "Modern Nicotine & Accurate Price History",
+    f3_d: "Presets for cigarettes, heated tobacco (IQOS / Ploom / glo / lil), vapes, pouches (Snus / Zyn), alcohol, and drinks. Price changes never rewrite past savings.",
+    f4_t: "Pay Once. Yours for Good.",
+    f4_d: "Core tracking, private iCloud sync, stealth Lock Screen widgets, and 60-second urge breathing stay free. Unlock Pro forever with one purchase (Family Sharing included).",
+    sec_support: "Support & FAQ",
+    sup_label: "Direct Support:",
+    sup_text: "Questions, feedback, or restore-purchase help? Email",
+    faq1: "<strong>How does sync work without an account?</strong> Setsu stores all logs locally via SwiftData and syncs exclusively through your own private Apple iCloud database.",
+    faq2: "<strong>Does Setsu read Apple Health?</strong> No. Setsu does not request HealthKit permissions and collects zero personal data.",
+    faq3: "<strong>Non-Medical Notice:</strong> Setsu is a personal habit timer and self-logging tool, not a medical device. If you experience heavy alcohol dependence, consult a physician before stopping abruptly."
+  },
+  ja: {
+    nav_home: "概要", nav_privacy: "プライバシー", nav_terms: "利用規約", nav_press: "プレス資料",
+    pill: "広告ゼロ · 登録不要 · 追跡ゼロ · 買い切り",
+    hero_title: "静かに整える、あなただけの節制カウンター。",
+    hero_lead: "iPhoneとApple Watchのためのミニマルな休肝日・禁酒・禁煙カウンター。ゼロに戻さない減酒モードと、人目を気にしないステルス文字盤。",
+    dial_sub: "休肝日",
+    sec_features: "続けやすさの理由",
+    f1_t: "完全禁酒も、週2の休肝日も",
+    f1_d: "連続記録モードと「飲んでも累計が消えない」休肝日・減量モードを切り替え可能。責めないUIで淡々と続けられます。",
+    f2_t: "見られても安心なステルス文字盤",
+    f2_d: "Apple Watchコンプリケーションやロック画面では「禁酒」「禁煙」の文字を出さず、数字と目盛りだけで静かに表示。",
+    f3_t: "加熱式たばこ＆値上げ対応の節約計算",
+    f3_d: "紙巻き、IQOS・Ploom・glo、お酒、甘い飲み物に対応。たばこ税の値上げで単価を変更しても、過去の節約額を改ざんしません。",
+    f4_t: "一度きりの買い切り。サブスクなし。",
+    f4_d: "基本計測、プライベートiCloud同期、ロック画面ウィジェット、60秒の深呼吸カードは無料。Proも1回限りの買い切り（ファミリー共有対応）。",
+    sec_support: "サポート・よくある質問",
+    sup_label: "お問い合わせ：",
+    sup_text: "不具合やご要望、購入の復元についてはこちらまで：",
+    faq1: "<strong>アカウントなしで同期できますか？</strong> はい。データは端末内とお客様個人のプライベートiCloudのみに保存されます。",
+    faq2: "<strong>ヘルスケア（HealthKit）は使いますか？</strong> いいえ。HealthKit権限は一切要求せず、個人データを収集しません。",
+    faq3: "<strong>医療に関するご注意：</strong> 本アプリは個人の習慣記録ツールであり、医療機器や治療を目的としたものではありません。重度の依存がある場合は急な断酒を避け医師にご相談ください。"
+  },
+  ko: {
+    nav_home: "소개", nav_privacy: "개인정보", nav_terms: "이용약관", nav_press: "보도자료",
+    pill: "광고 없음 · 회원가입 없음 · 추적 없음 · 일회성 구매",
+    hero_title: "조용한 절제, 오직 나만의 프라이버시 다이얼.",
+    hero_lead: "iPhone과 Apple Watch를 위한 미니멀 금연·절주 카운터. 하루 마셔도 초기화되지 않는 절주 모드와 주변 시선을 피하는 스텔스 워치 페이스.",
+    dial_sub: "쉬는 날",
+    sec_features: "핵심 특징",
+    f1_t: "완전 금연·금주와 절주 모드 분리",
+    f1_d: "연속 기록과 주간 목표 절주 모드를 선택할 수 있습니다. 한 번 기록해도 올해 누적 일수는 사라지지 않습니다.",
+    f2_t: "스텔스 Apple Watch 컴플리케이션",
+    f2_d: "워치와 잠금화면에서 '금주·금연' 문구 없이 깔끔한 링과 숫자만 표시해 직장이나 모임에서도 부담 없습니다.",
+    f3_t: "궐련형 전자담배 & 구간별 단가 계산",
+    f3_d: "연초, 궐련형 전자담배(IQOS·lil 등), 액상, 술, 당음료 지원. 담배값이 올라 단가를 바꿔도 과거 절약 금액은 그대로 유지됩니다.",
+    f4_t: "구독 없이 단 한 번의 구매",
+    f4_d: "기본 카운터, 개인 iCloud 동기화, 스텔스 잠금화면 위젯, 60초 호흡 카드는 무료. Pro도 구독 없는 평생 소장(가족 공유 지원).",
+    sec_support: "지원 및 문의",
+    sup_label: "고객 지원:",
+    sup_text: "문의, 피드백 또는 구매 복원 도움은 이메일로 연락해 주세요:",
+    faq1: "<strong>로그인 없이 어떻게 동기화되나요?</strong> 모든 기록은 기기 내 SwiftData와 사용자 개인 iCloud에만 저장됩니다.",
+    faq2: "<strong>Apple 건강(HealthKit)에 접근하나요?</strong> 아니요. 건강 데이터를 읽지 않으며 어떠한 개인정보도 수집하지 않습니다.",
+    faq3: "<strong>비의료 안내:</strong> 본 앱은 개인 습관 기록 도구이며 의학적 조언이나 치료를 제공하지 않습니다. 심한 알코올 의존이 있는 경우 갑작스러운 단주 전 의사와 상담하세요."
+  },
+  de: {
+    nav_home: "Übersicht", nav_privacy: "Datenschutz", nav_terms: "Nutzung", nav_press: "Presse",
+    pill: "0 Werbung · 0 Konto · 0 Tracking · Einmalkauf",
+    hero_title: "Ruhige Disziplin — ganz für dich allein.",
+    hero_lead: "Minimalistischer Zähler für Alkoholfrei, Rauchfrei & bewusste Reduktion auf iPhone und Apple Watch. Ohne Abo-Falle, ohne Scham, mit diskretem Watch-Zifferblatt.",
+    dial_sub: "FREIE TAGE",
+    sec_features: "Für den Alltag gebaut",
+    f1_t: "Ganz aufhören oder bewusst reduzieren",
+    f1_d: "Wechsle zwischen fortlaufendem Zähler und wöchentlichen freien Tagen. Ein notierter Abend löscht nicht deinen Jahresfortschritt.",
+    f2_t: "Diskrete Apple Watch Komplikationen",
+    f2_d: "Auf Uhr und Sperrbildschirm erscheinen nur Skala und Zahl — keine peinlichen Labels für Kollegen oder Freunde.",
+    f3_t: "Faire Preis-Historie bei Erhöhungen",
+    f3_d: "Vorlagen für Zigaretten, Tabakerhitzer, E-Zigaretten, Drehtabak, Snus, Alkohol u. v. m. Neue Preise ändern nie deine bisherigen Ersparnisse.",
+    f4_t: "Einmalkauf. Kein Abo.",
+    f4_d: "Grundfunktionen, private iCloud-Synchronisation, diskrete Sperrbildschirm-Widgets und die 60-Sekunden-Atemkarte bleiben kostenlos.",
+    sec_support: "Support & FAQ",
+    sup_label: "Direkter Kontakt:",
+    sup_text: "Fragen, Feedback oder Kauf wiederherstellen? Schreib an",
+    faq1: "<strong>Wie funktioniert die Synchronisation ohne Konto?</strong> Alle Daten liegen lokal auf deinen Geräten und optional in deiner eigenen privaten iCloud.",
+    faq2: "<strong>Greift Setsu auf Apple Health zu?</strong> Nein. Setsu nutzt kein HealthKit und erhebt keinerlei personenbezogene Daten.",
+    faq3: "<strong>Kein Medizinprodukt:</strong> Setsu ist ein reiner Gewohnheits- und Kosten-Zähler. Bei starker Alkoholabhängigkeit bitte vor einem abrupten Stopp ärztlichen Rat einholen."
+  },
+  "zh-Hant": {
+    nav_home: "簡介", nav_privacy: "隱私政策", nav_terms: "使用條款", nav_press: "媒體資料",
+    pill: "0 廣告 · 0 帳號 · 0 追蹤 · 一次性買斷",
+    hero_title: "安靜自律，只留給自己的隱私錶盤。",
+    hero_lead: "專為 iPhone 與 Apple Watch 打造的極簡戒菸、戒酒與減量計數器。破戒不清零的減量模式、防社死隱身錶面，沒有訂閱陷阱。",
+    dial_sub: "留白日",
+    sec_features: "核心設計",
+    f1_t: "徹底戒斷與減量留白雙模式",
+    f1_d: "支援連續計時與每週留白日目標。偶爾記錄一杯不會把全年累計清零，沒有說教與懲罰感。",
+    f2_t: "Apple Watch 隱身防社死複雜功能",
+    f2_d: "手腕與鎖定畫面僅顯示極簡刻度與數字，不出現敏感字樣或菸酒圖示，旁人看不出你在戒什麼。",
+    f3_t: "歷史分段單價，漲價不改舊帳",
+    f3_d: "支援紙菸、酒精、手搖飲與自訂習慣。未來調整單價時僅從生效日起計算，過往已省金額完整保留。",
+    f4_t: "一次買斷，之後不再打擾",
+    f4_d: "核心計數、私有 iCloud 同步、鎖屏隱身小工具與 60 秒呼吸急救卡免費。Pro 採一次性買斷並支援家人共享。",
+    sec_support: "支援與常見問題",
+    sup_label: "聯絡我們：",
+    sup_text: "使用疑問、建議或恢復購買協助，請來信：",
+    faq1: "<strong>沒有帳號如何跨裝置同步？</strong> 資料僅儲存在本機 SwiftData 與你個人的私有 Apple iCloud，開發者完全無法存取。",
+    faq2: "<strong>會讀取 Apple 健康嗎？</strong> 不會。Setsu 不串接 HealthKit，也不收集任何個人資料。",
+    faq3: "<strong>非醫療聲明：</strong> 本應用僅為個人習慣計時與自我記錄工具，非醫療器材。重度飲酒者突然停飲具風險，請先諮詢專業醫師。"
+  }
+};
+
+function detectLang() {
+  const saved = localStorage.getItem('setsu-lang');
+  if (saved && I18N[saved]) return saved;
+  const nav = (navigator.language || 'en').toLowerCase();
+  if (nav.startsWith('ja')) return 'ja';
+  if (nav.startsWith('ko')) return 'ko';
+  if (nav.startsWith('de')) return 'de';
+  if (nav.includes('hant') || nav.includes('tw') || nav.includes('hk') || nav.startsWith('zh')) return 'zh-Hant';
+  return 'en';
+}
+
+function applyLang(lang) {
+  const dict = I18N[lang] || I18N.en;
+  document.documentElement.lang = lang;
+  document.getElementById('langSelect').value = lang;
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const key = el.getAttribute('data-i18n');
+    if (dict[key]) el.innerHTML = dict[key];
+  });
+  try { localStorage.setItem('setsu-lang', lang); } catch (e) {}
+}
+
+document.getElementById('langSelect').addEventListener('change', e => applyLang(e.target.value));
+document.getElementById('themeBtn').addEventListener('click', () => {
+  const cur = document.documentElement.getAttribute('data-theme');
+  const next = cur === 'dark' ? 'light' : 'dark';
+  document.documentElement.setAttribute('data-theme', next);
+  try { localStorage.setItem('pivis-theme', next); } catch (e) {}
+});
+applyLang(detectLang());
+</script>
+</body>
+</html>

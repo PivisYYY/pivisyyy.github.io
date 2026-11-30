@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy Policy — Setsu (節)</title>
+<meta name="description" content="Setsu collects zero personal data. No servers, no accounts, no HealthKit, no tracking SDKs.">
+<link rel="stylesheet" href="style.css">
+<script>
+try {
+  var t = localStorage.getItem('pivis-theme');
+  if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+} catch (e) {}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand-group">
+      <a class="back" href="/">← Pivis</a>
+      <a class="brand" href="./">Setsu 節</a>
+    </div>
+    <nav class="links" aria-label="Navigation">
+      <a href="./">Overview</a>
+      <a href="privacy.html" aria-current="page">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="press.html">Press Kit</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="page-title">Privacy Policy</h1>
+    <p class="meta">Effective Date: December 1, 2026 · Zero-Backend Architecture</p>
+
+    <div class="note">
+      <strong>In one sentence:</strong> Setsu collects <strong>zero personal data</strong>. We have no user accounts, no backend servers, no Apple Health (HealthKit) access, and no third-party advertising or analytics SDKs.
+    </div>
+
+    <h2>1. Data Not Collected</h2>
+    <p>Setsu is built as a strictly on-device iOS and watchOS utility:</p>
+    <ul>
+      <li><strong>No Accounts:</strong> You never create an account, enter an email address, or sign in to any external service.</li>
+      <li><strong>No Developer Servers:</strong> Your habit names, streak dates, moderation logs, cost settings, and notes are never transmitted to or stored on any server operated by us.</li>
+      <li><strong>No HealthKit Access:</strong> Setsu does not request permission to read or write Apple Health data.</li>
+      <li><strong>No Third-Party SDKs:</strong> Setsu contains zero ad networks, crash-reporting trackers, behavioral analytics, or data-broker SDKs.</li>
+    </ul>
+
+    <h2>2. Where Your Data Lives</h2>
+    <ul>
+      <li><strong>On-Device Storage:</strong> All records are saved locally on your iPhone and Apple Watch using Apple's SwiftData framework.</li>
+      <li><strong>Private iCloud Sync (Optional):</strong> If iCloud is enabled on your Apple devices, your records sync solely through your private Apple CloudKit database governed by Apple's Privacy Policy. Neither the developer nor any third party can read or access your private iCloud container.</li>
+      <li><strong>CSV Export:</strong> When you choose to export your logs to CSV, the file is generated locally on your device and shared only where you explicitly send it.</li>
+    </ul>
+
+    <h2>3. In-App Purchases</h2>
+    <p>Optional Pro lifetime purchases are processed directly by Apple via StoreKit 2. We do not receive or store your payment details, billing address, or Apple ID. Family Sharing follows Apple's standard App Store rules.</p>
+
+    <h2>4. Data Deletion &amp; Control</h2>
+    <p>Because all data stays under your sole control, you can delete individual habits inside Setsu, disable iCloud sync in iOS Settings, or uninstall the app to remove local data immediately.</p>
+
+    <h2>5. Contact</h2>
+    <p>Developer: Independent Developer (Pivis Studio)<br>
+    Email: <a href="mailto:ttypp2000@126.com">ttypp2000@126.com</a></p>
+
+    <hr style="border:0;border-top:1px solid var(--line);margin:36px 0;">
+
+    <h2>日本語要約 / 한국어 요약 / Deutsch / 繁體中文</h2>
+    <ul>
+      <li><strong>日本語：</strong>Setsu（節）はアカウント不要・サーバー通信なし・HealthKit未使用・第三者SDK不使用です。すべての記録は端末内およびお客様個人のプライベートiCloudのみに保存され、開発者が閲覧することは一切ありません。</li>
+      <li><strong>한국어：</strong>Setsu는 회원가입, 외부 서버, HealthKit 접근 및 제3자 추적 SDK를 일절 사용하지 않습니다. 모든 기록은 기기 내부와 사용자 개인 iCloud에만 저장됩니다.</li>
+      <li><strong>Deutsch：</strong>Setsu erhebt keinerlei personenbezogene Daten (DSGVO-konform). Kein Konto, kein Server, kein HealthKit, keine Tracking- oder Werbe-SDKs. Alle Daten bleiben lokal auf deinem Gerät und optional in deiner privaten Apple iCloud.</li>
+      <li><strong>繁體中文：</strong>Setsu 不收集任何個人資料，無需註冊帳號、不連開發者伺服器、不存取 Apple 健康，亦無任何廣告或第三方追蹤 SDK；所有紀錄僅存於本機與你的私有 iCloud。</li>
+    </ul>
+  </main>
+
+  <footer class="site">
+    <div><a href="./">Overview</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="press.html">Press Kit</a></div>
+    <div>© 2026 Setsu (節) · Pivis Studio</div>
+  </footer>
+</div>
+</body>
+</html>
