@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Press Kit — Misbaha</title>
+<style>
+  :root {
+    --bg: #080a09; --card: #111513; --line: rgba(212, 185, 130, 0.16);
+    --fg: #f3efe6; --muted: #9b9990; --gold: #d4b982;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg); color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+    line-height: 1.65;
+  }
+  .container { max-width: 760px; margin: 0 auto; padding: 40px 20px 72px; }
+  a { color: var(--gold); text-decoration: none; }
+  .back { display: inline-block; font-size: 13px; margin-bottom: 24px; color: var(--muted); }
+  h1 { font-size: 28px; margin-bottom: 8px; }
+  .sub { font-size: 15px; color: var(--muted); margin-bottom: 28px; }
+  section {
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    padding: 22px; margin-bottom: 18px;
+  }
+  h2 { font-size: 16px; color: var(--gold); margin-bottom: 10px; }
+  p, li { font-size: 14px; color: var(--muted); margin-bottom: 8px; }
+  ul { padding-left: 18px; }
+  .facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  @media (max-width: 560px) { .facts { grid-template-columns: 1fr; } }
+  .fact { padding: 10px 12px; border-radius: 10px; background: rgba(255,255,255,0.03); }
+  .fact span { display: block; font-size: 11px; color: var(--muted); }
+  .fact strong { font-size: 14px; color: var(--fg); }
+</style>
+</head>
+<body>
+<div class="container">
+  <a class="back" href="index.html">← Back to Misbaha</a>
+  <h1>Misbaha Press &amp; Creator Kit</h1>
+  <p class="sub">Everything journalists, reviewers, and creators need to cover Misbaha. Promo codes available on request.</p>
+
+  <section>
+    <h2>Fact Sheet</h2>
+    <div class="facts">
+      <div class="fact"><span>App Name</span><strong>Misbaha: Tasbih Counter (مِسْبَحَة)</strong></div>
+      <div class="fact"><span>Platforms</span><strong>Standalone watchOS 10+ &amp; iOS Companion</strong></div>
+      <div class="fact"><span>Pricing</span><strong>Free Core · $4.99 One-Time Pro (Family Sharing)</strong></div>
+      <div class="fact"><span>Privacy</span><strong>Data Not Collected · 0 Ads · 0 SDKs · 0 Accounts</strong></div>
+      <div class="fact"><span>Languages</span><strong>English &amp; Arabic (Full RTL)</strong></div>
+      <div class="fact"><span>Press &amp; Promo Codes</span><strong><a href="mailto:ttypp2000@outlook.com">ttypp2000@outlook.com</a></strong></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>The Story (30-Second Pitch)</h2>
+    <p>Most digital tasbih apps feel like ad-heavy portals or loud tap counters that require staring at a phone screen. Misbaha treats your watch's physical crown as a precision instrument: every gentle rotation moves a bead with 1:1 synchronized haptic feedback, divider cues at beads 11 and 22, and a double-haptic cooldown lock at 33 so you never accidentally overshoot into the next phrase.</p>
+    <p>Built by an independent developer with a strict anti-gamification ethos — no streaks, no badges, no subscriptions, and no tracking.</p>
+  </section>
+
+  <section>
+    <h2>Key Highlights for Reviewers</h2>
+    <ul>
+      <li><strong>1:1 Tactile Sync:</strong> Disables mismatched system ticks so every physical haptic pulse corresponds strictly to +1 bead.</li>
+      <li><strong>Sleeve &amp; Overshoot Protection:</strong> One-way ratchet resets on reverse turns or idle pauses, plus a 1.2s phase-switch cooldown.</li>
+      <li><strong>Inclusive Presets:</strong> Supports 33·33·33+1, 33·33·34, and 34·33·33 traditions neutrally out of the box.</li>
+      <li><strong>Honest Monetization:</strong> Essential after-salah counting is permanently free; a single $4.99 purchase unlocks 6 crafted bead materials, custom sequences up to 1000, full Watch Face complications, and a private 7-day log for the whole family.</li>
+    </ul>
+  </section>
+</div>
+</body>
+</html>
